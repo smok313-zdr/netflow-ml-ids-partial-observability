@@ -1,23 +1,20 @@
-# Dataset setup
+# Dataset
 
-The notebook expects the public **NF-UNSW-NB15-v2** dataset. The dataset files are not included in this repository.
+The experiments use the public **NF-UNSW-NB15-v2** benchmark. The archive and extracted CSV are deliberately excluded from this repository.
 
-## Expected file layout in Google Drive
-
-Create the following location in your Google Drive:
+Place the original archive in the root of the Google Drive working copy:
 
 ```text
-MyDrive/
-└── ICMCIS_2027/
-    └── fe6cb615d161452c_MOHANAD_A4706.zip
+MyDrive/ICMCIS_2027_reproduction/
+└── fe6cb615d161452c_MOHANAD_A4706.zip
 ```
 
-The notebook reads this CSV member from the ZIP archive:
+The notebook expects this member inside the ZIP:
 
 ```text
 fe6cb615d161452c_MOHANAD_A4706/data/NF-UNSW-NB15-v2.csv
 ```
 
-If the archive obtained from the original dataset distributor has a different filename or internal directory structure, update the corresponding `zip_path` and `csv_name` definitions in the notebook before running it. The original source and citation should be taken from the dataset documentation referenced by the paper.
+The data loader verifies the record count (2,390,275), the 37 model features, the binary `Label` distribution, and all ten `Attack` category counts before proceeding.
 
-Do not commit the dataset, copies of the CSV, or derived data files to this repository.
+Obtain the dataset from its original distributor and follow its citation and usage conditions. Do not upload the archive or extracted CSV to this repository.
