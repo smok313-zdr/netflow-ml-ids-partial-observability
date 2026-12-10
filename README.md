@@ -2,15 +2,18 @@
 
 Research code and frozen outputs for the study **“Robustness of Machine Learning-Based Intrusion Detection Under Partial NetFlow Observability for Military Communication Networks”** (ICMCIS 2027).
 
-This repository is curated: it contains the accepted Universal V3 workflow and the final result artifacts used for analysis. Exploratory V1/V2 model runs, obsolete split variants, duplicate notebook snapshots, trained model binaries, and the source dataset are excluded.
+This repository is curated: it contains the accepted Universal V3 workflow and the final result summaries. Exploratory V1/V2 model runs, obsolete split variants, duplicate notebook snapshots, trained model binaries, and the source dataset are excluded.
 
 ## Contents
 
 - `notebooks/01_reproduce_universal_v3.ipynb`: selected workflow K98–K109, with notebook outputs cleared.
-- `results/universal_v3/`: frozen V3 split, feature and objective configuration, predictions needed for statistical audit, result tables, bootstrap outputs, and final diagnostics.
-- `DATASET.md`: source dataset setup.
+- `results/README.md` and `results/KEY_RESULTS.md`: index and selected final findings.
 - `REPRODUCIBILITY.md`: execution order, provenance and reproducibility boundaries.
-- `requirements.txt`: Python dependencies.
+- `DATASET.md`: source dataset setup.
+- `scripts/validate_artifacts.py`: validator for the frozen split and feature configuration.
+- `ARTIFACT_UPLOAD.md`: instructions for adding the accompanying binary result bundle under `results/universal_v3/`.
+
+The detailed result bundle is supplied separately as `netflow-ml-ids-partial-observability-results.zip`; extract it at the repository root and commit `results/universal_v3/` as described in `ARTIFACT_UPLOAD.md`.
 
 ## Final workflow
 
