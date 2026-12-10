@@ -1,0 +1,13 @@
+{
+  "repository_name": "netflow-ml-ids-partial-observability",
+  "prepared_on": "2026-12-10",
+  "source_notebook": "ICMCIS_2027_NetFlow_ML.ipynb",
+  "original_code_cells": 169,
+  "code_sources_preserved": true,
+  "notebook_outputs_cleared": true,
+  "dataset_included": false,
+  "source_notebook_sha256": "58387994930054d6e9748e531e8d8df964afab05632d55ca804fa3c5e940e022",
+  "prepared_notebook_sha256": "09961609b340f8e1fc7f42fcb7ff23017b408b8293d9ffa5c0541df978010160",
+  "notebook_storage": "gzip-compressed .ipynb",
+  "compressed_notebook_sha256": "4351ff17298b3da6ef194ee062da6fbb732179b2a72d6868a240ea836a7c3d16"
+}
