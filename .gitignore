@@ -1,29 +1,27 @@
-# Data and large experiment artifacts
-data/
-results/
-*.csv
-*.zip
-*.npz
-*.npy
+# Dataset archive (never publish)
+fe6cb615d161452c_MOHANAD_A4706.zip
+*.csv.gz
+raw_data/
+data/raw/
+
+# Model binaries and temporary checkpoints
 *.joblib
 *.pkl
 *.pickle
-*.parquet
-*.arrow
-*.feather
-*.h5
-*.hdf5
-
-# Notebook and Python runtime artifacts
-.ipynb_checkpoints/
 __pycache__/
+.ipynb_checkpoints/
 *.py[cod]
-.env
-.env.*
-!.env.example
 
-# Local/editor files
+# Colab / editor state
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+.env
+.env.*
+!.env.example
+
+# Ignore generated training artifacts but retain curated results tables and arrays
+results/universal_v3/**/models/
+results/universal_v3/**/predictions/
+results/universal_v3/**/cache/
