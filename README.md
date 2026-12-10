@@ -4,19 +4,15 @@ Research code accompanying the ICMCIS 2027 study on machine-learning-based intru
 
 ## Repository contents
 
-```text
-.
-├── DATASET.md
-├── README.md
-├── CITATION.cff
-├── requirements.txt
-├── .gitignore
-├── PREPARATION_MANIFEST.json
-└── notebooks/
-    └── ICMCIS_2027_NetFlow_ML.ipynb.gz
-```
+This initial repository setup contains:
 
-The compressed notebook contains the original iterative Google Colab research workflow. All 169 original code cells are retained. Notebook outputs and execution counters have been cleared for publication. The code itself has not been refactored into a new pipeline. The `.ipynb.gz` file is a gzip-compressed Jupyter notebook; decompress it before opening in Google Colab or Jupyter.
+- `DATASET.md`: dataset setup instructions.
+- `requirements.txt`: Python dependencies.
+- `CITATION.cff`: citation metadata.
+- `.gitignore`: exclusions for datasets and generated artifacts.
+- `PREPARATION_MANIFEST.json`: checksums and preparation details for the publication notebook.
+
+The publication notebook is prepared separately as a gzip-compressed Jupyter notebook. It preserves all 169 original code cells and has had all cell outputs and execution counters cleared. It is not yet included in this repository because the connected GitHub interface used for this setup cannot transfer binary notebook attachments. The prepared archive can be added as `notebooks/ICMCIS_2027_NetFlow_ML.ipynb.gz`; decompress it before opening in Google Colab or Jupyter.
 
 ## Research scope
 
@@ -40,22 +36,13 @@ The notebook was developed in Google Colab. The following versions were recorded
 
 The workflow also uses SciPy and joblib. `requirements.txt` lists the main Python dependencies. Google Colab provides the `google.colab` integration used for Drive mounting.
 
-## Restore the notebook
-
-The notebook is stored with gzip compression. Download it and decompress it before opening:
-
-```bash
-gzip -dk notebooks/ICMCIS_2027_NetFlow_ML.ipynb.gz
-```
-
-This creates `notebooks/ICMCIS_2027_NetFlow_ML.ipynb`.
-
 ## Running the notebook
 
-1. Open the notebook in Google Colab.
-2. Obtain the NF-UNSW-NB15-v2 dataset and place the archive in the Google Drive location described in `DATASET.md`.
-3. Ensure sufficient Google Drive storage and Colab RAM are available. The dataset contains approximately 2.39 million records and several stages create large intermediate arrays.
-4. Follow the stages in the notebook and preserve generated intermediate files in the project directory on Google Drive.
+1. Add the prepared notebook to `notebooks/` and decompress it.
+2. Open it in Google Colab.
+3. Obtain the NF-UNSW-NB15-v2 dataset and place the archive in the Google Drive location described in `DATASET.md`.
+4. Ensure sufficient Google Drive storage and Colab RAM are available. The dataset contains approximately 2.39 million records and several stages create large intermediate arrays.
+5. Follow the stages in the notebook and preserve generated intermediate files in the project directory on Google Drive.
 
 **Important reproducibility note:** this is a full research-development notebook, not a clean, linear `Run all` workflow. It contains exploratory and successive implementation stages. Some later cells expect intermediate files, models, or arrays created by earlier stages. Do not execute every cell blindly in sequence. The final A/B/C experiment code and associated diagnostics are located in the later K98–K109 sections; prerequisite data and split preparation occurs earlier.
 
