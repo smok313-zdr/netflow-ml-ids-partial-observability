@@ -1,0 +1,52 @@
+name: Import curated Universal V3 text artifacts
+
+on:
+  push:
+    paths:
+      - "results/.upload/READY"
+
+permissions:
+  contents: write
+
+jobs:
+  import-results:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Decode and verify the curated archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f results/.upload/READY
+          mapfile -t parts < <(find results/.upload -maxdepth 1 -type f -name 'part-*.b64' | sort -V)
+          if [ "${#parts[@]}" -lt 20 ]; then
+            echo "Incomplete upload: only ${#parts[@]} archive segments found."
+            exit 1
+          fi
+          cat "${parts[@]}" | tr -d '\r\n' | base64 --decode > /tmp/universal-v3-text-artifacts.tar.gz
+          gzip -t /tmp/universal-v3-text-artifacts.tar.gz
+          tar -tzf /tmp/universal-v3-text-artifacts.tar.gz > /tmp/archive-files.txt
+          tar -xzf /tmp/universal-v3-text-artifacts.tar.gz -C .
+          count=$(find results/universal_v3 -type f | wc -l)
+          if [ "$count" -lt 60 ]; then
+            echo "Expected at least 60 selected artifacts, found $count."
+            exit 1
+          fi
+          echo "Imported $count curated files."
+          test -f results/universal_v3/optimizer_K96/final_splits/data_splits_universal_v3_distribution_priority_seed42.npz
+
+      - name: Commit imported results
+        shell: bash
+        run: |
+          set -euo pipefail
+          rm -rf results/.upload
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/universal_v3
+          git add -u results/.upload
+          git commit -m "Add curated Universal V3 result artifacts"
+          git push
