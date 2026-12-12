@@ -1,0 +1,66 @@
+{
+  "experiment": "K105",
+  "description": "Final descriptive and statistical summary of experiments A, B and C.",
+  "input_files": {
+    "point_metrics": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K104_paired_cluster_bootstrap/K104_model_point_metrics.csv",
+    "bootstrap_results": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K104_paired_cluster_bootstrap/K104_paired_cluster_bootstrap_results.csv",
+    "four_seed_consistency": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K104_paired_cluster_bootstrap/K104_four_seed_consistency.csv"
+  },
+  "scenarios": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8"
+  ],
+  "seeds": [
+    20261124,
+    20261125,
+    20261126,
+    20261127
+  ],
+  "metrics": [
+    "macro_f1",
+    "f1_attack",
+    "precision",
+    "recall",
+    "average_precision",
+    "roc_auc",
+    "fpr"
+  ],
+  "operational_metrics": [
+    "false_alarms_per_10000_flows",
+    "missed_attacks_per_10000_flows"
+  ],
+  "threshold_policy": {
+    "A": "Validation Macro F1 optimization",
+    "B_NaN": "K103 validation-selected thresholds",
+    "C": "Validation Macro F1 optimization per seed and scenario",
+    "B_Zero_S4": "K103 validation-selected threshold"
+  },
+  "bootstrap": {
+    "method": "Paired Poisson(1) component-level cluster bootstrap",
+    "correction": "Holm-Bonferroni",
+    "seed_consistency_rule": "Significant and favourable in all four C seeds",
+    "bootstrap_metrics": [
+      "macro_f1",
+      "f1_attack",
+      "precision",
+      "recall",
+      "average_precision",
+      "fpr"
+    ],
+    "roc_auc_note": "ROC AUC is reported descriptively; it was not included in K104 bootstrap significance testing."
+  },
+  "outputs": {
+    "final_metrics": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K105_final_summary/K105_final_metrics_long.csv",
+    "operational_summary": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K105_final_summary/K105_operational_summary.csv",
+    "s4_zero_imputation": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K105_final_summary/K105_S4_zero_imputation_comparison.csv",
+    "seed_level_bootstrap": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K105_final_summary/K105_seed_level_bootstrap_results.csv",
+    "ieee_latex": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K105_final_summary/K105_ieee_table.tex"
+  }
+}

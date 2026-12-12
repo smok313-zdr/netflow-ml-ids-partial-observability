@@ -1,0 +1,66 @@
+{
+  "experiment": "K106",
+  "description": "Validation-only selection of the best imputation strategy for each scenario, followed by test evaluation.",
+  "strategies": [
+    "nan",
+    "zero",
+    "median"
+  ],
+  "scenarios": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8"
+  ],
+  "strategy_selection_metric": "validation_macro_f1",
+  "test_labels_used_for_selection": false,
+  "K103_prediction_layout": {
+    "p_val_nan": [
+      9,
+      358067
+    ],
+    "p_val_zero": [
+      9,
+      358067
+    ],
+    "p_val_median": [
+      9,
+      358067
+    ],
+    "p_test_nan": [
+      9,
+      359085
+    ],
+    "p_test_zero": [
+      9,
+      359085
+    ],
+    "p_test_median": [
+      9,
+      359085
+    ]
+  },
+  "K103_scenario_order": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8"
+  ],
+  "outputs": {
+    "validation_comparison": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K106_B_best_audit/K106_validation_strategy_comparison.csv",
+    "best_selection": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K106_B_best_audit/K106_B_best_selection.csv",
+    "best_test_metrics": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K106_B_best_audit/K106_B_best_test_metrics.csv",
+    "prediction_audit": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K106_B_best_audit/K106_K103_K104_prediction_audit.csv",
+    "best_predictions": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K106_B_best_audit/K106_B_best_predictions.npz"
+  }
+}

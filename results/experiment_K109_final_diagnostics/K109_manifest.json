@@ -1,0 +1,29 @@
+{
+  "experiment": "K109",
+  "dominant_component": 11,
+  "scenario": "S4",
+  "seeds": [
+    20261124,
+    20261125,
+    20261126,
+    20261127
+  ],
+  "component_analysis": {
+    "score_quantiles": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K109_final_diagnostics/K109_component_11_score_analysis.csv",
+    "traffic_profile": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K109_final_diagnostics/K109_component_11_traffic_profile.csv",
+    "protocol_l7_combinations": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K109_final_diagnostics/K109_component_11_protocol_L7_combinations.csv",
+    "feature_patterns": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K109_final_diagnostics/K109_component_11_feature_patterns.csv"
+  },
+  "scenario_analysis": {
+    "table": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K109_final_diagnostics/K109_scenario_degradation_calibration.csv",
+    "figure_png": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K109_final_diagnostics/K109_ranking_loss_vs_residual_macro_gap.png",
+    "figure_pdf": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K109_final_diagnostics/K109_ranking_loss_vs_residual_macro_gap.pdf"
+  },
+  "interpretation_notes": [
+    "Component 11 scores are examined across all four masking seeds.",
+    "PROTOCOL and L7_PROTO are reported as dataset codes; semantic mapping requires verification against dataset documentation.",
+    "AP loss is measured relative to the scenario-specific A model.",
+    "Residual Macro F1 gap is measured after validation-selected threshold calibration.",
+    "Calibration gain is reported separately and is not assumed to be smaller in S4 than in S3."
+  ]
+}

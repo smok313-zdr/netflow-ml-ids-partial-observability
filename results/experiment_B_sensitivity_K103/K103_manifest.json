@@ -1,0 +1,37 @@
+{
+    "step": "K103",
+    "experiment": "B imputation and threshold sensitivity",
+    "split": "Universal V3 distribution_priority",
+    "model": "HGB_S0",
+    "model_retrained": false,
+    "imputation_strategies": [
+        "NaN",
+        "Zero",
+        "Median"
+    ],
+    "median_source": "Training subset only",
+    "threshold_methods": [
+        "Fixed 0.5",
+        "Macro F1 maximization on Validation"
+    ],
+    "validation_records": 358067,
+    "test_records": 359085,
+    "threshold_selection_uses_test": false,
+    "metrics": [
+        "Macro F1",
+        "F1 Attack",
+        "Precision",
+        "Recall",
+        "Average Precision",
+        "ROC AUC",
+        "FPR",
+        "False alarms per 10,000 flows",
+        "Missed attacks per 10,000 flows"
+    ],
+    "created_utc": "2026-11-25T09:00:55.620549+00:00",
+    "files": {
+        "metrics": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_B_sensitivity_K103/K103_B_sensitivity_metrics.csv",
+        "thresholds": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_B_sensitivity_K103/K103_validation_thresholds.csv",
+        "predictions": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_B_sensitivity_K103/K103_B_sensitivity_predictions.npz"
+    }
+}

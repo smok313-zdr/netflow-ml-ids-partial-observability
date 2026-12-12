@@ -1,0 +1,81 @@
+\begin{longtable}{llrrrcc}
+\caption{Performance comparison under partial feature observability. C values are reported as mean and standard deviation over four masking seeds. Significance counts refer to Holm-adjusted paired component bootstrap tests.} \label{tab:final_model_comparison} \\
+\toprule
+Scenario & Metric & A & B-NaN & C (mean $\pm$ SD) & C vs. B significant (n/4) & C vs. A significant (n/4) \\
+\midrule
+\endfirsthead
+\caption[]{Performance comparison under partial feature observability. C values are reported as mean and standard deviation over four masking seeds. Significance counts refer to Holm-adjusted paired component bootstrap tests.} \\
+\toprule
+Scenario & Metric & A & B-NaN & C (mean $\pm$ SD) & C vs. B significant (n/4) & C vs. A significant (n/4) \\
+\midrule
+\endhead
+\midrule
+\multicolumn{7}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+S0 & Macro F1 & 0.9676 & 0.9676 & 0.9537 $\pm$ 0.0081 & 0/4 & 0/4 \\
+S0 & F1 Attack & 0.9374 & 0.9374 & 0.9107 $\pm$ 0.0158 & 0/4 & 0/4 \\
+S0 & Precision & 0.9206 & 0.9206 & 0.8836 $\pm$ 0.0102 & 0/4 & 0/4 \\
+S0 & Recall & 0.9548 & 0.9548 & 0.9407 $\pm$ 0.0429 & 0/4 & 0/4 \\
+S0 & Average Precision & 0.9735 & 0.9735 & 0.9679 $\pm$ 0.0010 & 0/4 & 0/4 \\
+S0 & ROC AUC & 0.9992 & 0.9992 & 0.9990 $\pm$ 0.0000 & N/A & N/A \\
+S0 & False Positive Rate & 0.0029 & 0.0029 & 0.0044 $\pm$ 0.0006 & 0/4 & 0/4 \\
+S1 & Macro F1 & 0.9663 & 0.9561 & 0.9569 $\pm$ 0.0004 & 0/4 & 0/4 \\
+S1 & F1 Attack & 0.9350 & 0.9153 & 0.9168 $\pm$ 0.0007 & 0/4 & 0/4 \\
+S1 & Precision & 0.9026 & 0.8725 & 0.8708 $\pm$ 0.0038 & 0/4 & 0/4 \\
+S1 & Recall & 0.9700 & 0.9626 & 0.9681 $\pm$ 0.0059 & 0/4 & 0/4 \\
+S1 & Average Precision & 0.9632 & 0.8983 & 0.9384 $\pm$ 0.0017 & 0/4 & 0/4 \\
+S1 & ROC AUC & 0.9991 & 0.9976 & 0.9983 $\pm$ 0.0000 & N/A & N/A \\
+S1 & False Positive Rate & 0.0037 & 0.0050 & 0.0051 $\pm$ 0.0002 & 0/4 & 0/4 \\
+S2 & Macro F1 & 0.9675 & 0.9460 & 0.9483 $\pm$ 0.0096 & 0/4 & 0/4 \\
+S2 & F1 Attack & 0.9373 & 0.8957 & 0.9002 $\pm$ 0.0186 & 0/4 & 0/4 \\
+S2 & Precision & 0.9178 & 0.8969 & 0.8825 $\pm$ 0.0075 & 0/4 & 0/4 \\
+S2 & Recall & 0.9576 & 0.8944 & 0.9197 $\pm$ 0.0464 & 0/4 & 0/4 \\
+S2 & Average Precision & 0.9732 & 0.9673 & 0.9629 $\pm$ 0.0024 & 0/4 & 0/4 \\
+S2 & ROC AUC & 0.9992 & 0.9991 & 0.9988 $\pm$ 0.0002 & N/A & N/A \\
+S2 & False Positive Rate & 0.0031 & 0.0037 & 0.0044 $\pm$ 0.0005 & 0/4 & 0/4 \\
+S3 & Macro F1 & 0.9652 & 0.9267 & 0.9259 $\pm$ 0.0077 & 0/4 & 0/4 \\
+S3 & F1 Attack & 0.9328 & 0.8591 & 0.8573 $\pm$ 0.0150 & 0/4 & 0/4 \\
+S3 & Precision & 0.9224 & 0.7684 & 0.7888 $\pm$ 0.0081 & 1/4 & 0/4 \\
+S3 & Recall & 0.9434 & 0.9740 & 0.9398 $\pm$ 0.0384 & 1/4 & 1/4 \\
+S3 & Average Precision & 0.9689 & 0.8429 & 0.8493 $\pm$ 0.0755 & 0/4 & 0/4 \\
+S3 & ROC AUC & 0.9989 & 0.9949 & 0.9957 $\pm$ 0.0013 & N/A & N/A \\
+S3 & False Positive Rate & 0.0028 & 0.0105 & 0.0090 $\pm$ 0.0007 & 1/4 & 0/4 \\
+S4 & Macro F1 & 0.9453 & 0.7286 & 0.9245 $\pm$ 0.0753 & 3/4 & 0/4 \\
+S4 & F1 Attack & 0.8942 & 0.4908 & 0.8558 $\pm$ 0.1423 & 3/4 & 0/4 \\
+S4 & Precision & 0.9298 & 0.3396 & 0.8001 $\pm$ 0.2107 & 3/4 & 1/4 \\
+S4 & Recall & 0.8611 & 0.8852 & 0.9509 $\pm$ 0.0110 & 4/4 & 0/4 \\
+S4 & Average Precision & 0.9606 & 0.4005 & 0.9507 $\pm$ 0.0136 & 4/4 & 0/4 \\
+S4 & ROC AUC & 0.9988 & 0.9596 & 0.9981 $\pm$ 0.0010 & N/A & N/A \\
+S4 & False Positive Rate & 0.0023 & 0.0614 & 0.0117 $\pm$ 0.0164 & 0/4 & 0/4 \\
+S5 & Macro F1 & 0.9585 & 0.9542 & 0.9480 $\pm$ 0.0096 & 0/4 & 0/4 \\
+S5 & F1 Attack & 0.9199 & 0.9117 & 0.8995 $\pm$ 0.0187 & 0/4 & 0/4 \\
+S5 & Precision & 0.8786 & 0.8673 & 0.8879 $\pm$ 0.0100 & 2/4 & 1/4 \\
+S5 & Recall & 0.9653 & 0.9609 & 0.9129 $\pm$ 0.0481 & 1/4 & 1/4 \\
+S5 & Average Precision & 0.9707 & 0.9611 & 0.9399 $\pm$ 0.0243 & 0/4 & 0/4 \\
+S5 & ROC AUC & 0.9991 & 0.9989 & 0.9984 $\pm$ 0.0004 & N/A & N/A \\
+S5 & False Positive Rate & 0.0048 & 0.0052 & 0.0041 $\pm$ 0.0006 & 0/4 & 0/4 \\
+S6 & Macro F1 & 0.9677 & 0.9581 & 0.9538 $\pm$ 0.0082 & 0/4 & 0/4 \\
+S6 & F1 Attack & 0.9377 & 0.9193 & 0.9109 $\pm$ 0.0159 & 0/4 & 0/4 \\
+S6 & Precision & 0.9222 & 0.8818 & 0.8842 $\pm$ 0.0104 & 2/4 & 0/4 \\
+S6 & Recall & 0.9537 & 0.9601 & 0.9405 $\pm$ 0.0429 & 0/4 & 1/4 \\
+S6 & Average Precision & 0.9702 & 0.9726 & 0.9646 $\pm$ 0.0007 & 0/4 & 0/4 \\
+S6 & ROC AUC & 0.9989 & 0.9992 & 0.9987 $\pm$ 0.0000 & N/A & N/A \\
+S6 & False Positive Rate & 0.0029 & 0.0046 & 0.0044 $\pm$ 0.0006 & 0/4 & 0/4 \\
+S7 & Macro F1 & 0.9674 & 0.9581 & 0.9538 $\pm$ 0.0082 & 0/4 & 0/4 \\
+S7 & F1 Attack & 0.9371 & 0.9192 & 0.9109 $\pm$ 0.0159 & 0/4 & 0/4 \\
+S7 & Precision & 0.9205 & 0.8818 & 0.8833 $\pm$ 0.0104 & 1/4 & 0/4 \\
+S7 & Recall & 0.9544 & 0.9600 & 0.9416 $\pm$ 0.0435 & 0/4 & 1/4 \\
+S7 & Average Precision & 0.9706 & 0.9727 & 0.9645 $\pm$ 0.0009 & 0/4 & 0/4 \\
+S7 & ROC AUC & 0.9990 & 0.9992 & 0.9987 $\pm$ 0.0000 & N/A & N/A \\
+S7 & False Positive Rate & 0.0029 & 0.0046 & 0.0045 $\pm$ 0.0006 & 0/4 & 0/4 \\
+S8 & Macro F1 & 0.9666 & 0.9558 & 0.9569 $\pm$ 0.0003 & 0/4 & 0/4 \\
+S8 & F1 Attack & 0.9356 & 0.9148 & 0.9170 $\pm$ 0.0006 & 0/4 & 0/4 \\
+S8 & Precision & 0.9077 & 0.8715 & 0.8710 $\pm$ 0.0040 & 1/4 & 0/4 \\
+S8 & Recall & 0.9651 & 0.9627 & 0.9681 $\pm$ 0.0057 & 0/4 & 0/4 \\
+S8 & Average Precision & 0.9620 & 0.8921 & 0.9351 $\pm$ 0.0021 & 0/4 & 0/4 \\
+S8 & ROC AUC & 0.9990 & 0.9973 & 0.9981 $\pm$ 0.0002 & N/A & N/A \\
+S8 & False Positive Rate & 0.0035 & 0.0051 & 0.0051 $\pm$ 0.0002 & 0/4 & 0/4 \\
+\end{longtable}

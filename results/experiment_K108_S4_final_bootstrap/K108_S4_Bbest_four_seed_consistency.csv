@@ -1,0 +1,7 @@
+comparison,scenario,metric,n_seeds,significant_seeds,favourable_seeds,median_delta,minimum_delta,maximum_delta,all_four_significant,all_four_favourable,robust_advantage_4of4
+C_vs_B_Best,S4,average_precision,4,4,4,0.3105663504092187,0.2912500423144828,0.321239945843518,True,True,True
+C_vs_B_Best,S4,f1_attack,4,3,4,0.2830082276636815,0.0012424252903624478,0.29125324900724536,False,True,False
+C_vs_B_Best,S4,fpr,4,0,3,-0.0001788140017131535,-0.0004153099394628083,0.03246339360134284,False,False,False
+C_vs_B_Best,S4,macro_f1,4,3,3,0.14529456416513076,-0.0038418683224861194,0.14955818517224495,False,False,False
+C_vs_B_Best,S4,precision,4,3,3,0.07351889204345874,-0.34657481593092393,0.07726809087183772,False,False,False
+C_vs_B_Best,S4,recall,4,4,4,0.4325024279702169,0.41259307219164776,0.4374393007445775,True,True,True

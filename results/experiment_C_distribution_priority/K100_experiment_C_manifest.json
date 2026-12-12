@@ -1,0 +1,140 @@
+{
+    "experiment": "C",
+    "step": "K100",
+    "split": "Universal_V3_distribution_priority",
+    "mask_seeds": [
+        20261124,
+        20261125,
+        20261126,
+        20261127
+    ],
+    "model_parameters": {
+        "learning_rate": 0.1,
+        "max_iter": 100,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "l2_regularization": 1.0,
+        "early_stopping": false,
+        "random_state": 42
+    },
+    "training_scheme": "Each training record receives exactly one of nine feature-group missingness scenarios. Assignment is balanced within each Attack category.",
+    "evaluation_scheme": "Each trained model is evaluated on all nine feature-group missingness scenarios.",
+    "threshold": 0.5,
+    "scenarios": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+    ],
+    "features": [
+        "PROTOCOL",
+        "L7_PROTO",
+        "IN_BYTES",
+        "IN_PKTS",
+        "OUT_BYTES",
+        "OUT_PKTS",
+        "TCP_FLAGS",
+        "CLIENT_TCP_FLAGS",
+        "SERVER_TCP_FLAGS",
+        "FLOW_DURATION_MILLISECONDS",
+        "DURATION_IN",
+        "DURATION_OUT",
+        "MIN_TTL",
+        "MAX_TTL",
+        "LONGEST_FLOW_PKT",
+        "SHORTEST_FLOW_PKT",
+        "MIN_IP_PKT_LEN",
+        "MAX_IP_PKT_LEN",
+        "SRC_TO_DST_SECOND_BYTES",
+        "DST_TO_SRC_SECOND_BYTES",
+        "RETRANSMITTED_IN_BYTES",
+        "RETRANSMITTED_IN_PKTS",
+        "RETRANSMITTED_OUT_BYTES",
+        "RETRANSMITTED_OUT_PKTS",
+        "SRC_TO_DST_AVG_THROUGHPUT",
+        "DST_TO_SRC_AVG_THROUGHPUT",
+        "NUM_PKTS_UP_TO_128_BYTES",
+        "NUM_PKTS_128_TO_256_BYTES",
+        "NUM_PKTS_256_TO_512_BYTES",
+        "NUM_PKTS_512_TO_1024_BYTES",
+        "NUM_PKTS_1024_TO_1514_BYTES",
+        "TCP_WIN_MAX_IN",
+        "TCP_WIN_MAX_OUT",
+        "DNS_QUERY_ID",
+        "DNS_QUERY_TYPE",
+        "DNS_TTL_ANSWER",
+        "FTP_COMMAND_RET_CODE"
+    ],
+    "removed_features": {
+        "S0": [],
+        "S1": [
+            "PROTOCOL",
+            "L7_PROTO"
+        ],
+        "S2": [
+            "IN_BYTES",
+            "IN_PKTS",
+            "OUT_BYTES",
+            "OUT_PKTS",
+            "FLOW_DURATION_MILLISECONDS",
+            "DURATION_IN",
+            "DURATION_OUT"
+        ],
+        "S3": [
+            "TCP_FLAGS",
+            "CLIENT_TCP_FLAGS",
+            "SERVER_TCP_FLAGS",
+            "RETRANSMITTED_IN_BYTES",
+            "RETRANSMITTED_IN_PKTS",
+            "RETRANSMITTED_OUT_BYTES",
+            "RETRANSMITTED_OUT_PKTS",
+            "TCP_WIN_MAX_IN",
+            "TCP_WIN_MAX_OUT"
+        ],
+        "S4": [
+            "MIN_TTL",
+            "MAX_TTL",
+            "LONGEST_FLOW_PKT",
+            "SHORTEST_FLOW_PKT",
+            "MIN_IP_PKT_LEN",
+            "MAX_IP_PKT_LEN",
+            "NUM_PKTS_UP_TO_128_BYTES",
+            "NUM_PKTS_128_TO_256_BYTES",
+            "NUM_PKTS_256_TO_512_BYTES",
+            "NUM_PKTS_512_TO_1024_BYTES",
+            "NUM_PKTS_1024_TO_1514_BYTES"
+        ],
+        "S5": [
+            "SRC_TO_DST_SECOND_BYTES",
+            "DST_TO_SRC_SECOND_BYTES",
+            "SRC_TO_DST_AVG_THROUGHPUT",
+            "DST_TO_SRC_AVG_THROUGHPUT"
+        ],
+        "S6": [
+            "DNS_QUERY_ID",
+            "DNS_QUERY_TYPE",
+            "DNS_TTL_ANSWER",
+            "FTP_COMMAND_RET_CODE"
+        ],
+        "S7": [
+            "DNS_QUERY_ID",
+            "DNS_QUERY_TYPE",
+            "DNS_TTL_ANSWER"
+        ],
+        "S8": [
+            "PROTOCOL",
+            "L7_PROTO",
+            "DNS_QUERY_ID",
+            "DNS_QUERY_TYPE",
+            "DNS_TTL_ANSWER",
+            "FTP_COMMAND_RET_CODE"
+        ]
+    },
+    "aggregate_results": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_C_distribution_priority/K100_experiment_C_four_seed_summary.csv",
+    "completed_utc": "2026-11-24T21:50:10.337505+00:00"
+}

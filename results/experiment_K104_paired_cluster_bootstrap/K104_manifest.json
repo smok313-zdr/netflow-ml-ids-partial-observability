@@ -1,0 +1,506 @@
+{
+  "experiment": "K104",
+  "preparation_stage": "K104A",
+  "description": "Validation-calibrated predictions for paired component-level bootstrap.",
+  "n_validation": 358067,
+  "n_test": 359085,
+  "n_test_components": 13788,
+  "seeds": [
+    20261124,
+    20261125,
+    20261126,
+    20261127
+  ],
+  "scenarios": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8"
+  ],
+  "threshold_policy": {
+    "A": "Validation Macro F1 optimization",
+    "C": "Validation Macro F1 optimization per seed and scenario",
+    "B_NaN": "K103 validation-selected thresholds",
+    "B_Zero_S4": "K103 validation-selected threshold"
+  },
+  "k103_threshold_source": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_B_sensitivity_K103/K103_B_sensitivity_metrics.csv",
+  "models": [
+    {
+      "model_key": "A|S0",
+      "model_kind": "A",
+      "scenario": "S0",
+      "seed": null,
+      "p_val_npz_key": "model_000_p_val",
+      "p_test_npz_key": "model_000_p_test"
+    },
+    {
+      "model_key": "A|S1",
+      "model_kind": "A",
+      "scenario": "S1",
+      "seed": null,
+      "p_val_npz_key": "model_001_p_val",
+      "p_test_npz_key": "model_001_p_test"
+    },
+    {
+      "model_key": "A|S2",
+      "model_kind": "A",
+      "scenario": "S2",
+      "seed": null,
+      "p_val_npz_key": "model_002_p_val",
+      "p_test_npz_key": "model_002_p_test"
+    },
+    {
+      "model_key": "A|S3",
+      "model_kind": "A",
+      "scenario": "S3",
+      "seed": null,
+      "p_val_npz_key": "model_003_p_val",
+      "p_test_npz_key": "model_003_p_test"
+    },
+    {
+      "model_key": "A|S4",
+      "model_kind": "A",
+      "scenario": "S4",
+      "seed": null,
+      "p_val_npz_key": "model_004_p_val",
+      "p_test_npz_key": "model_004_p_test"
+    },
+    {
+      "model_key": "A|S5",
+      "model_kind": "A",
+      "scenario": "S5",
+      "seed": null,
+      "p_val_npz_key": "model_005_p_val",
+      "p_test_npz_key": "model_005_p_test"
+    },
+    {
+      "model_key": "A|S6",
+      "model_kind": "A",
+      "scenario": "S6",
+      "seed": null,
+      "p_val_npz_key": "model_006_p_val",
+      "p_test_npz_key": "model_006_p_test"
+    },
+    {
+      "model_key": "A|S7",
+      "model_kind": "A",
+      "scenario": "S7",
+      "seed": null,
+      "p_val_npz_key": "model_007_p_val",
+      "p_test_npz_key": "model_007_p_test"
+    },
+    {
+      "model_key": "A|S8",
+      "model_kind": "A",
+      "scenario": "S8",
+      "seed": null,
+      "p_val_npz_key": "model_008_p_val",
+      "p_test_npz_key": "model_008_p_test"
+    },
+    {
+      "model_key": "C|20261124|S0",
+      "model_kind": "C",
+      "scenario": "S0",
+      "seed": 20261124,
+      "p_val_npz_key": "model_009_p_val",
+      "p_test_npz_key": "model_009_p_test"
+    },
+    {
+      "model_key": "C|20261124|S1",
+      "model_kind": "C",
+      "scenario": "S1",
+      "seed": 20261124,
+      "p_val_npz_key": "model_010_p_val",
+      "p_test_npz_key": "model_010_p_test"
+    },
+    {
+      "model_key": "C|20261124|S2",
+      "model_kind": "C",
+      "scenario": "S2",
+      "seed": 20261124,
+      "p_val_npz_key": "model_011_p_val",
+      "p_test_npz_key": "model_011_p_test"
+    },
+    {
+      "model_key": "C|20261124|S3",
+      "model_kind": "C",
+      "scenario": "S3",
+      "seed": 20261124,
+      "p_val_npz_key": "model_012_p_val",
+      "p_test_npz_key": "model_012_p_test"
+    },
+    {
+      "model_key": "C|20261124|S4",
+      "model_kind": "C",
+      "scenario": "S4",
+      "seed": 20261124,
+      "p_val_npz_key": "model_013_p_val",
+      "p_test_npz_key": "model_013_p_test"
+    },
+    {
+      "model_key": "C|20261124|S5",
+      "model_kind": "C",
+      "scenario": "S5",
+      "seed": 20261124,
+      "p_val_npz_key": "model_014_p_val",
+      "p_test_npz_key": "model_014_p_test"
+    },
+    {
+      "model_key": "C|20261124|S6",
+      "model_kind": "C",
+      "scenario": "S6",
+      "seed": 20261124,
+      "p_val_npz_key": "model_015_p_val",
+      "p_test_npz_key": "model_015_p_test"
+    },
+    {
+      "model_key": "C|20261124|S7",
+      "model_kind": "C",
+      "scenario": "S7",
+      "seed": 20261124,
+      "p_val_npz_key": "model_016_p_val",
+      "p_test_npz_key": "model_016_p_test"
+    },
+    {
+      "model_key": "C|20261124|S8",
+      "model_kind": "C",
+      "scenario": "S8",
+      "seed": 20261124,
+      "p_val_npz_key": "model_017_p_val",
+      "p_test_npz_key": "model_017_p_test"
+    },
+    {
+      "model_key": "C|20261125|S0",
+      "model_kind": "C",
+      "scenario": "S0",
+      "seed": 20261125,
+      "p_val_npz_key": "model_018_p_val",
+      "p_test_npz_key": "model_018_p_test"
+    },
+    {
+      "model_key": "C|20261125|S1",
+      "model_kind": "C",
+      "scenario": "S1",
+      "seed": 20261125,
+      "p_val_npz_key": "model_019_p_val",
+      "p_test_npz_key": "model_019_p_test"
+    },
+    {
+      "model_key": "C|20261125|S2",
+      "model_kind": "C",
+      "scenario": "S2",
+      "seed": 20261125,
+      "p_val_npz_key": "model_020_p_val",
+      "p_test_npz_key": "model_020_p_test"
+    },
+    {
+      "model_key": "C|20261125|S3",
+      "model_kind": "C",
+      "scenario": "S3",
+      "seed": 20261125,
+      "p_val_npz_key": "model_021_p_val",
+      "p_test_npz_key": "model_021_p_test"
+    },
+    {
+      "model_key": "C|20261125|S4",
+      "model_kind": "C",
+      "scenario": "S4",
+      "seed": 20261125,
+      "p_val_npz_key": "model_022_p_val",
+      "p_test_npz_key": "model_022_p_test"
+    },
+    {
+      "model_key": "C|20261125|S5",
+      "model_kind": "C",
+      "scenario": "S5",
+      "seed": 20261125,
+      "p_val_npz_key": "model_023_p_val",
+      "p_test_npz_key": "model_023_p_test"
+    },
+    {
+      "model_key": "C|20261125|S6",
+      "model_kind": "C",
+      "scenario": "S6",
+      "seed": 20261125,
+      "p_val_npz_key": "model_024_p_val",
+      "p_test_npz_key": "model_024_p_test"
+    },
+    {
+      "model_key": "C|20261125|S7",
+      "model_kind": "C",
+      "scenario": "S7",
+      "seed": 20261125,
+      "p_val_npz_key": "model_025_p_val",
+      "p_test_npz_key": "model_025_p_test"
+    },
+    {
+      "model_key": "C|20261125|S8",
+      "model_kind": "C",
+      "scenario": "S8",
+      "seed": 20261125,
+      "p_val_npz_key": "model_026_p_val",
+      "p_test_npz_key": "model_026_p_test"
+    },
+    {
+      "model_key": "C|20261126|S0",
+      "model_kind": "C",
+      "scenario": "S0",
+      "seed": 20261126,
+      "p_val_npz_key": "model_027_p_val",
+      "p_test_npz_key": "model_027_p_test"
+    },
+    {
+      "model_key": "C|20261126|S1",
+      "model_kind": "C",
+      "scenario": "S1",
+      "seed": 20261126,
+      "p_val_npz_key": "model_028_p_val",
+      "p_test_npz_key": "model_028_p_test"
+    },
+    {
+      "model_key": "C|20261126|S2",
+      "model_kind": "C",
+      "scenario": "S2",
+      "seed": 20261126,
+      "p_val_npz_key": "model_029_p_val",
+      "p_test_npz_key": "model_029_p_test"
+    },
+    {
+      "model_key": "C|20261126|S3",
+      "model_kind": "C",
+      "scenario": "S3",
+      "seed": 20261126,
+      "p_val_npz_key": "model_030_p_val",
+      "p_test_npz_key": "model_030_p_test"
+    },
+    {
+      "model_key": "C|20261126|S4",
+      "model_kind": "C",
+      "scenario": "S4",
+      "seed": 20261126,
+      "p_val_npz_key": "model_031_p_val",
+      "p_test_npz_key": "model_031_p_test"
+    },
+    {
+      "model_key": "C|20261126|S5",
+      "model_kind": "C",
+      "scenario": "S5",
+      "seed": 20261126,
+      "p_val_npz_key": "model_032_p_val",
+      "p_test_npz_key": "model_032_p_test"
+    },
+    {
+      "model_key": "C|20261126|S6",
+      "model_kind": "C",
+      "scenario": "S6",
+      "seed": 20261126,
+      "p_val_npz_key": "model_033_p_val",
+      "p_test_npz_key": "model_033_p_test"
+    },
+    {
+      "model_key": "C|20261126|S7",
+      "model_kind": "C",
+      "scenario": "S7",
+      "seed": 20261126,
+      "p_val_npz_key": "model_034_p_val",
+      "p_test_npz_key": "model_034_p_test"
+    },
+    {
+      "model_key": "C|20261126|S8",
+      "model_kind": "C",
+      "scenario": "S8",
+      "seed": 20261126,
+      "p_val_npz_key": "model_035_p_val",
+      "p_test_npz_key": "model_035_p_test"
+    },
+    {
+      "model_key": "C|20261127|S0",
+      "model_kind": "C",
+      "scenario": "S0",
+      "seed": 20261127,
+      "p_val_npz_key": "model_036_p_val",
+      "p_test_npz_key": "model_036_p_test"
+    },
+    {
+      "model_key": "C|20261127|S1",
+      "model_kind": "C",
+      "scenario": "S1",
+      "seed": 20261127,
+      "p_val_npz_key": "model_037_p_val",
+      "p_test_npz_key": "model_037_p_test"
+    },
+    {
+      "model_key": "C|20261127|S2",
+      "model_kind": "C",
+      "scenario": "S2",
+      "seed": 20261127,
+      "p_val_npz_key": "model_038_p_val",
+      "p_test_npz_key": "model_038_p_test"
+    },
+    {
+      "model_key": "C|20261127|S3",
+      "model_kind": "C",
+      "scenario": "S3",
+      "seed": 20261127,
+      "p_val_npz_key": "model_039_p_val",
+      "p_test_npz_key": "model_039_p_test"
+    },
+    {
+      "model_key": "C|20261127|S4",
+      "model_kind": "C",
+      "scenario": "S4",
+      "seed": 20261127,
+      "p_val_npz_key": "model_040_p_val",
+      "p_test_npz_key": "model_040_p_test"
+    },
+    {
+      "model_key": "C|20261127|S5",
+      "model_kind": "C",
+      "scenario": "S5",
+      "seed": 20261127,
+      "p_val_npz_key": "model_041_p_val",
+      "p_test_npz_key": "model_041_p_test"
+    },
+    {
+      "model_key": "C|20261127|S6",
+      "model_kind": "C",
+      "scenario": "S6",
+      "seed": 20261127,
+      "p_val_npz_key": "model_042_p_val",
+      "p_test_npz_key": "model_042_p_test"
+    },
+    {
+      "model_key": "C|20261127|S7",
+      "model_kind": "C",
+      "scenario": "S7",
+      "seed": 20261127,
+      "p_val_npz_key": "model_043_p_val",
+      "p_test_npz_key": "model_043_p_test"
+    },
+    {
+      "model_key": "C|20261127|S8",
+      "model_kind": "C",
+      "scenario": "S8",
+      "seed": 20261127,
+      "p_val_npz_key": "model_044_p_val",
+      "p_test_npz_key": "model_044_p_test"
+    },
+    {
+      "model_key": "B_NaN|S0",
+      "model_kind": "B_NaN",
+      "scenario": "S0",
+      "seed": null,
+      "p_val_npz_key": null,
+      "p_test_npz_key": "model_045_p_test"
+    },
+    {
+      "model_key": "B_NaN|S1",
+      "model_kind": "B_NaN",
+      "scenario": "S1",
+      "seed": null,
+      "p_val_npz_key": null,
+      "p_test_npz_key": "model_046_p_test"
+    },
+    {
+      "model_key": "B_NaN|S2",
+      "model_kind": "B_NaN",
+      "scenario": "S2",
+      "seed": null,
+      "p_val_npz_key": null,
+      "p_test_npz_key": "model_047_p_test"
+    },
+    {
+      "model_key": "B_NaN|S3",
+      "model_kind": "B_NaN",
+      "scenario": "S3",
+      "seed": null,
+      "p_val_npz_key": null,
+      "p_test_npz_key": "model_048_p_test"
+    },
+    {
+      "model_key": "B_NaN|S4",
+      "model_kind": "B_NaN",
+      "scenario": "S4",
+      "seed": null,
+      "p_val_npz_key": null,
+      "p_test_npz_key": "model_049_p_test"
+    },
+    {
+      "model_key": "B_NaN|S5",
+      "model_kind": "B_NaN",
+      "scenario": "S5",
+      "seed": null,
+      "p_val_npz_key": null,
+      "p_test_npz_key": "model_050_p_test"
+    },
+    {
+      "model_key": "B_NaN|S6",
+      "model_kind": "B_NaN",
+      "scenario": "S6",
+      "seed": null,
+      "p_val_npz_key": null,
+      "p_test_npz_key": "model_051_p_test"
+    },
+    {
+      "model_key": "B_NaN|S7",
+      "model_kind": "B_NaN",
+      "scenario": "S7",
+      "seed": null,
+      "p_val_npz_key": null,
+      "p_test_npz_key": "model_052_p_test"
+    },
+    {
+      "model_key": "B_NaN|S8",
+      "model_kind": "B_NaN",
+      "scenario": "S8",
+      "seed": null,
+      "p_val_npz_key": null,
+      "p_test_npz_key": "model_053_p_test"
+    },
+    {
+      "model_key": "B_Zero|S4",
+      "model_kind": "B_Zero",
+      "scenario": "S4",
+      "seed": null,
+      "p_val_npz_key": null,
+      "p_test_npz_key": "model_054_p_test"
+    }
+  ],
+  "probability_file": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K104_paired_cluster_bootstrap/K104_probabilities.npz",
+  "threshold_file": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K104_paired_cluster_bootstrap/K104_model_thresholds.csv",
+  "point_metrics_file": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K104_paired_cluster_bootstrap/K104_model_point_metrics.csv",
+  "K104B": {
+    "bootstrap_method": "Paired Poisson(1) cluster bootstrap on connected test components",
+    "shared_component_weights": true,
+    "n_bootstrap_confusion_metrics": 5000,
+    "n_bootstrap_average_precision": 1500,
+    "bootstrap_batch_confusion": 128,
+    "bootstrap_batch_ap": 16,
+    "random_seed_confusion": 20261128,
+    "random_seed_ap": 20261129,
+    "metrics": [
+      "macro_f1",
+      "f1_attack",
+      "precision",
+      "recall",
+      "fpr",
+      "average_precision"
+    ],
+    "comparisons": [
+      "C_vs_B_NaN: S0-S8",
+      "C_vs_A: S0-S8",
+      "C_vs_B_Zero: S4"
+    ],
+    "multiple_comparison_correction": "Holm-Bonferroni separately for each C seed and comparison; family includes all scenario x metric tests in that comparison.",
+    "four_seed_rule": "Robust advantage requires Holm-adjusted p < 0.05 and favourable effect direction in all four C seeds.",
+    "results_file": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K104_paired_cluster_bootstrap/K104_paired_cluster_bootstrap_results.csv",
+    "four_seed_consistency_file": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K104_paired_cluster_bootstrap/K104_four_seed_consistency.csv",
+    "bootstrap_distributions_file": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K104_paired_cluster_bootstrap/K104_bootstrap_distributions.npz",
+    "maximum_ap_validation_error": 2.220446049250313e-16
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "experiment": "K107",
+  "scenario": "S4",
+  "seeds": [
+    20261124,
+    20261125,
+    20261126,
+    20261127
+  ],
+  "component_level_analysis": true,
+  "unique_pattern_method": "Pandas 64-bit hash of the S4 projected feature vector; hash collisions are theoretically possible but extremely unlikely.",
+  "outputs": {
+    "summary": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K107_S4_false_positive_concentration/K107_FP_concentration_summary.csv",
+    "top_components": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K107_S4_false_positive_concentration/K107_FP_top_components.csv",
+    "pattern_concentration": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/experiment_K107_S4_false_positive_concentration/K107_FP_pattern_concentration.csv"
+  }
+}
