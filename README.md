@@ -1,25 +1,23 @@
 # ML-IDS robustness under partial NetFlow observability
 
-Research code and frozen outputs for the study **“Robustness of Machine Learning-Based Intrusion Detection Under Partial NetFlow Observability for Military Communication Networks”** (ICMCIS 2027).
+Research code and curated experimental artifacts for the study **“Robustness of Machine Learning-Based Intrusion Detection Under Partial NetFlow Observability for Military Communication Networks”** (ICMCIS 2027).
 
-This repository is curated: it contains the accepted Universal V3 workflow and the final result summaries. Exploratory V1/V2 model runs, obsolete split variants, duplicate notebook snapshots, trained model binaries, and the source dataset are excluded.
+This repository contains the selected Universal V3 workflow and its frozen result artifacts. Exploratory V1/V2 model runs, obsolete split variants, duplicate notebook snapshots, trained model binaries, and the source dataset are excluded.
 
 ## Contents
 
 - `notebooks/01_reproduce_universal_v3.ipynb`: selected workflow K98–K109, with notebook outputs cleared.
-- `results/README.md` and `results/KEY_RESULTS.md`: index and selected final findings.
+- `results/README.md` and `results/KEY_RESULTS.md`: result index and selected final findings.
+- `results/universal_v3/`: frozen split, experiment A/B/C outputs, sensitivity analyses, bootstrap results and final diagnostics.
 - `REPRODUCIBILITY.md`: execution order, provenance and reproducibility boundaries.
 - `DATASET.md`: source dataset setup.
 - `scripts/validate_artifacts.py`: validator for the frozen split and feature configuration.
-- `ARTIFACT_UPLOAD.md`: instructions for adding the accompanying binary result bundle under `results/universal_v3/`.
-
-The detailed result bundle is supplied separately as `netflow-ml-ids-partial-observability-results.zip`; extract it at the repository root and commit `results/universal_v3/` as described in `ARTIFACT_UPLOAD.md`.
 
 ## Final workflow
 
 The notebook runs Experiment A (dedicated models), Experiment B (inference-time masking), Experiment C (four randomized training-mask initializations), B imputation/threshold sensitivity, validation-selected B-Best, paired component bootstrap, and final S4/component diagnostics.
 
-The exact Universal V3 `distribution_priority` split is supplied as a frozen input. K94 objective specification and K96 optimizer provenance are included, but the approximately 1.33 GB of feature-histogram intermediates used by K96 are not. Thus, downstream experiments can be reproduced against the supplied split; the full split optimization is not a one-click rerun.
+The exact Universal V3 `distribution_priority` split is committed under `results/universal_v3/optimizer_K96/final_splits/`. K94 objective specification and K96 optimizer provenance are included, but the approximately 1.33 GB of feature-histogram intermediates used by K96 are not. Thus, downstream experiments can be reproduced against the supplied split; the full split optimization is not a one-click rerun.
 
 ## Selected findings
 
