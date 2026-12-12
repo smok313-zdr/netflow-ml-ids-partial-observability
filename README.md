@@ -32,6 +32,3 @@ The study uses a public benchmark, not operational military network telemetry. I
 
 Recorded Colab versions: Python 3.13.18, NumPy 2.4.6, pandas 2.2.3, scikit-learn 1.6.1 and Matplotlib 3.10.0. See `requirements.txt`.
 
-## License
-
-No software license is declared. Until a license is added, reuse and redistribution are not granted.
