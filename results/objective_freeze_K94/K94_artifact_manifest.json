@@ -1,0 +1,7 @@
+{
+    "step": "K94",
+    "audit_csv": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/objective_freeze_K94/K94_objective_configuration_audit.csv",
+    "audit_json": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/objective_freeze_K94/K94_objective_configuration_audit_summary.json",
+    "frozen_specification": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/objective_freeze_K94/universal_v3_objective_specification_K94_FROZEN.json",
+    "frozen": true
+}

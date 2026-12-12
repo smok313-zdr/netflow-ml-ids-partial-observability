@@ -1,0 +1,69 @@
+{
+    "experiment": "Universal V3 objective configuration audit",
+    "step": "K94",
+    "created_utc": "2026-11-24T20:27:34.527734+00:00",
+    "checks_total": 43,
+    "checks_passed": 43,
+    "checks_failed": 0,
+    "audit_passed": true,
+    "K93_summary": {
+        "tests_total": 16,
+        "tests_passed": 16,
+        "tests_failed": 0,
+        "validation_passed": true,
+        "combined_objective_scores": {
+            "class_priority": 0.19308963258918266,
+            "balanced": 0.21713917775773162,
+            "distribution_priority": 0.24118872292628057
+        },
+        "synthetic_C1_size": 0.5396825396825397,
+        "synthetic_C1_categories": 0.02794568354980062,
+        "synthetic_C2": 0.2684411352352903,
+        "synthetic_C3": 0.20566651106892322,
+        "balanced_C3": 0.1500353313311068,
+        "concentrated_C3": 0.20566651106892322
+    },
+    "K92_artifacts": {
+        "C1_size_detail.csv": true,
+        "C1_category_detail.csv": true,
+        "C2_feature_objective_detail.csv": true,
+        "C2_feature_pair_detail.csv": true,
+        "C3_concentration_detail.csv": true,
+        "C4_integrity_check.csv": true,
+        "V1_V2_objective_baseline.csv": true,
+        "feature_pair_JS_partial.csv": true
+    },
+    "K88_profile_inventory": {
+        "file_count": 19,
+        "total_bytes": 1332696740
+    },
+    "component_mapping": {
+        "rows": 2390275,
+        "unique_components": 85209
+    },
+    "V2_split_archive_keys": [
+        "train_idx",
+        "val_idx",
+        "test_idx",
+        "component_split_assignment"
+    ],
+    "K91_json_inventory": [
+        {
+            "path": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/objective_specification_v1/universal_v3_objective_config.json",
+            "top_level_keys": [
+                "version",
+                "dataset",
+                "target_split_ratios",
+                "target_subset_sizes",
+                "global_category_counts",
+                "feature_groups",
+                "feature_group_weights",
+                "category_feature_weights",
+                "objective_weight_scenarios",
+                "concentration",
+                "objective_definitions",
+                "optimization_policy"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,204 @@
+{
+    "step": "K102",
+    "created_utc": "2026-11-25T08:51:51.607271+00:00",
+    "optimizer_pool_coverage": {
+        "candidate_components": 1600,
+        "all_components": 85209,
+        "candidate_component_share_pct": 1.8777359199145631,
+        "candidate_records": 1716624,
+        "all_records": 2390275,
+        "candidate_record_share_pct": 71.8170085032057,
+        "remaining_components": 83609,
+        "remaining_records": 673651,
+        "remaining_record_share_pct": 28.1829914967943
+    },
+    "component_masking": [
+        {
+            "seed": 20261124,
+            "active_train_components": 57999,
+            "components_with_all_records_in_one_scenario": 44995,
+            "single_scenario_component_pct": 77.57892377454783,
+            "dominant_share_mean": 0.8556397382849387,
+            "dominant_share_p50": 1.0,
+            "dominant_share_p90": 1.0,
+            "dominant_share_p99": 1.0,
+            "large_components_count": 1103,
+            "large_components_dominant_share_mean": 0.1399078903281545
+        },
+        {
+            "seed": 20261125,
+            "active_train_components": 57999,
+            "components_with_all_records_in_one_scenario": 44974,
+            "single_scenario_component_pct": 77.54271625372851,
+            "dominant_share_mean": 0.8555939362733003,
+            "dominant_share_p50": 1.0,
+            "dominant_share_p90": 1.0,
+            "dominant_share_p99": 1.0,
+            "large_components_count": 1103,
+            "large_components_dominant_share_mean": 0.13985751027053558
+        },
+        {
+            "seed": 20261126,
+            "active_train_components": 57999,
+            "components_with_all_records_in_one_scenario": 45010,
+            "single_scenario_component_pct": 77.60478628941878,
+            "dominant_share_mean": 0.8557491440659127,
+            "dominant_share_p50": 1.0,
+            "dominant_share_p90": 1.0,
+            "dominant_share_p99": 1.0,
+            "large_components_count": 1103,
+            "large_components_dominant_share_mean": 0.1399718096087983
+        },
+        {
+            "seed": 20261127,
+            "active_train_components": 57999,
+            "components_with_all_records_in_one_scenario": 44988,
+            "single_scenario_component_pct": 77.5668546009414,
+            "dominant_share_mean": 0.8554429886489945,
+            "dominant_share_p50": 1.0,
+            "dominant_share_p90": 1.0,
+            "dominant_share_p99": 1.0,
+            "large_components_count": 1103,
+            "large_components_dominant_share_mean": 0.13962815903558357
+        }
+    ],
+    "S4_four_seed_metrics": [
+        {
+            "seed": 20261124,
+            "macro_f1": 0.8118267794301091,
+            "f1_attack": 0.6430329087910008,
+            "precision": 0.4828426395939086,
+            "recall": 0.9622855292975073,
+            "average_precision": 0.9335401586826648,
+            "roc_auc": 0.9968465275998761,
+            "fpr": 0.0367289727712421,
+            "fp": 12735,
+            "fn": 466,
+            "tp": 11890
+        },
+        {
+            "seed": 20261125,
+            "macro_f1": 0.9585094921269709,
+            "f1_attack": 0.9200015496067873,
+            "precision": 0.8823660548413466,
+            "recall": 0.9609906118484947,
+            "average_precision": 0.9594351583503176,
+            "roc_auc": 0.9988612491802301,
+            "fpr": 0.004565525237289064,
+            "fp": 1583,
+            "fn": 482,
+            "tp": 11874
+        },
+        {
+            "seed": 20261126,
+            "macro_f1": 0.9642216846419938,
+            "f1_attack": 0.9310022583910911,
+            "precision": 0.8971184151283206,
+            "recall": 0.967546131434121,
+            "average_precision": 0.9635300622117,
+            "roc_auc": 0.9990450201357901,
+            "fpr": 0.003954096715302152,
+            "fp": 1371,
+            "fn": 401,
+            "tp": 11955
+        },
+        {
+            "seed": 20261127,
+            "macro_f1": 0.9621129121994167,
+            "f1_attack": 0.926915381899494,
+            "precision": 0.89942900647126,
+            "recall": 0.9561346714146973,
+            "average_precision": 0.9462777752044839,
+            "roc_auc": 0.9976930971923509,
+            "fpr": 0.0038098918752108996,
+            "fp": 1321,
+            "fn": 542,
+            "tp": 11814
+        }
+    ],
+    "S4_variability": [
+        {
+            "metric": "macro_f1",
+            "mean": 0.9241677170996225,
+            "std": 0.0749310837493166,
+            "minimum": 0.8118267794301091,
+            "maximum": 0.9642216846419938,
+            "range": 0.1523949052118847
+        },
+        {
+            "metric": "precision",
+            "mean": 0.7904390290087089,
+            "std": 0.2052034953159103,
+            "minimum": 0.4828426395939086,
+            "maximum": 0.89942900647126,
+            "range": 0.4165863668773514
+        },
+        {
+            "metric": "recall",
+            "mean": 0.961739235998705,
+            "std": 0.004690062304517334,
+            "minimum": 0.9561346714146973,
+            "maximum": 0.967546131434121,
+            "range": 0.011411460019423725
+        },
+        {
+            "metric": "average_precision",
+            "mean": 0.9506957886122915,
+            "std": 0.013600608356445809,
+            "minimum": 0.9335401586826648,
+            "maximum": 0.9635300622117,
+            "range": 0.02998990352903519
+        },
+        {
+            "metric": "roc_auc",
+            "mean": 0.9981114735270619,
+            "std": 0.0010342146387318652,
+            "minimum": 0.9968465275998761,
+            "maximum": 0.9990450201357901,
+            "range": 0.002198492535913976
+        },
+        {
+            "metric": "fpr",
+            "mean": 0.012264621649761054,
+            "std": 0.01631285629608927,
+            "minimum": 0.0038098918752108996,
+            "maximum": 0.0367289727712421,
+            "range": 0.0329190808960312
+        }
+    ],
+    "model_configuration": [
+        {
+            "seed": 20261124,
+            "random_state": 42,
+            "early_stopping": false,
+            "max_iter": 100,
+            "learning_rate": 0.1,
+            "max_leaf_nodes": 31
+        },
+        {
+            "seed": 20261125,
+            "random_state": 42,
+            "early_stopping": false,
+            "max_iter": 100,
+            "learning_rate": 0.1,
+            "max_leaf_nodes": 31
+        },
+        {
+            "seed": 20261126,
+            "random_state": 42,
+            "early_stopping": false,
+            "max_iter": 100,
+            "learning_rate": 0.1,
+            "max_leaf_nodes": 31
+        },
+        {
+            "seed": 20261127,
+            "random_state": 42,
+            "early_stopping": false,
+            "max_iter": 100,
+            "learning_rate": 0.1,
+            "max_leaf_nodes": 31
+        }
+    ],
+    "interpretation_note": "AP and ROC AUC are threshold-independent ranking metrics. Their cross-seed variability should be considered separately from threshold-dependent precision, recall, F1 and FPR."
+}

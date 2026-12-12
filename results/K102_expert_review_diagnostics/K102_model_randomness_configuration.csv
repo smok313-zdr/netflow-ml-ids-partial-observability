@@ -1,0 +1,5 @@
+seed,random_state,early_stopping,max_iter,learning_rate,max_leaf_nodes
+20261124,42,False,100,0.1,31
+20261125,42,False,100,0.1,31
+20261126,42,False,100,0.1,31
+20261127,42,False,100,0.1,31

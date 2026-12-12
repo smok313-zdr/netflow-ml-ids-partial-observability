@@ -1,0 +1,109 @@
+{
+    "components": {
+        "C1_size": 0.0009602733829025589,
+        "C1_category_counts": 0.032099917334074,
+        "C2_feature_distribution": 0.24178797172463318,
+        "C3_component_concentration": 0.02817349492923283
+    },
+    "objective_scores": {
+        "class_priority": 0.11246853245469642,
+        "balanced": 0.13343733789375234,
+        "distribution_priority": 0.15440614333280825
+    },
+    "split_sizes": [
+        1673123,
+        358067,
+        359085
+    ],
+    "split_component_counts": [
+        57999,
+        13422,
+        13788
+    ],
+    "category_counts": {
+        "Benign": [
+            1600904,
+            347589,
+            346729
+        ],
+        "Analysis": [
+            1967,
+            173,
+            159
+        ],
+        "Backdoor": [
+            1702,
+            191,
+            276
+        ],
+        "DoS": [
+            4109,
+            761,
+            924
+        ],
+        "Exploits": [
+            21848,
+            4684,
+            5019
+        ],
+        "Fuzzers": [
+            15248,
+            3101,
+            3961
+        ],
+        "Generic": [
+            14922,
+            759,
+            879
+        ],
+        "Reconnaissance": [
+            11493,
+            494,
+            792
+        ],
+        "Shellcode": [
+            814,
+            289,
+            324
+        ],
+        "Worms": [
+            116,
+            26,
+            22
+        ]
+    },
+    "C2_pair_scores": {
+        "Train-Validation": 0.2520354031422338,
+        "Train-Test": 0.27921169142820074,
+        "Validation-Test": 0.1941168206034649
+    },
+    "C3_details": {
+        "top_k_mean": 0.03274930199319559,
+        "top_k_scores": [
+            0.08737968461561317,
+            0.006528187041889462,
+            0.004340034322084133
+        ],
+        "max_share_penalty": 0.023597687865270073,
+        "max_component_shares": [
+            0.14280838886322164,
+            0.10182172610153965,
+            0.16189203113468956
+        ],
+        "max_component_sizes": [
+            238936,
+            36459,
+            58133
+        ]
+    },
+    "scenario_optimized": "distribution_priority",
+    "accepted_moves_this_run": 1096,
+    "candidate_components": 1600,
+    "candidate_operations": 3200,
+    "passes": 2,
+    "elapsed_seconds": 76.755337,
+    "starting_point": "Universal V1",
+    "optimizer": "Two-pass greedy coordinate descent over deterministic candidate subset",
+    "split_file": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/optimizer_K96/final_splits/data_splits_universal_v3_distribution_priority_seed42.npz",
+    "finished_utc": "2026-11-24T20:51:15.845410+00:00"
+}

@@ -1,0 +1,37 @@
+{
+  "version": "universal_v3_component_profiles_v1",
+  "n_components": 85209,
+  "n_records": 2390275,
+  "categories": [
+    "Benign",
+    "Analysis",
+    "Backdoor",
+    "DoS",
+    "Exploits",
+    "Fuzzers",
+    "Generic",
+    "Reconnaissance",
+    "Shellcode",
+    "Worms"
+  ],
+  "features": [
+    "PROTOCOL",
+    "IN_BYTES",
+    "IN_PKTS",
+    "OUT_BYTES",
+    "OUT_PKTS",
+    "TCP_WIN_MAX_OUT",
+    "RETRANSMITTED_OUT_BYTES",
+    "MAX_IP_PKT_LEN",
+    "SRC_TO_DST_SECOND_BYTES",
+    "DST_TO_SRC_SECOND_BYTES",
+    "SRC_TO_DST_AVG_THROUGHPUT",
+    "DST_TO_SRC_AVG_THROUGHPUT",
+    "FTP_COMMAND_RET_CODE"
+  ],
+  "numeric_bins": 10,
+  "categorical_rule": "Exact categories when unique values <= 256",
+  "numeric_rule": "Global quantile bins with separate missing bin",
+  "profile_shape_description": "One row per component; columns are category-by-feature-bin counts",
+  "purpose": "Component-level feature distribution profiles for grouped split optimization"
+}

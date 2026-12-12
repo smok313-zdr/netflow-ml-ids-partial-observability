@@ -1,0 +1,4 @@
+scenario,records_total,train,validation,test,components_total,mapping_consistent,component_integrity,category_counts_consistent,status
+balanced,2390275,1673194,358541,358540,85209,True,True,True,PASS
+class_priority,2390275,1673206,358529,358540,85209,True,True,True,PASS
+distribution_priority,2390275,1673123,358067,359085,85209,True,True,True,PASS

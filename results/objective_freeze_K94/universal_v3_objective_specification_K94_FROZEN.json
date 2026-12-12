@@ -1,0 +1,167 @@
+{
+    "experiment": "Universal V3 objective function",
+    "validation": "K93 synthetic validation",
+    "created_utc": "2026-11-24T20:25:30.249776+00:00",
+    "target_ratios": [
+        0.7,
+        0.15,
+        0.15
+    ],
+    "splits": [
+        "Train",
+        "Validation",
+        "Test"
+    ],
+    "categories": [
+        "Benign",
+        "Analysis",
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Fuzzers",
+        "Generic",
+        "Reconnaissance",
+        "Shellcode",
+        "Worms"
+    ],
+    "category_weights": {
+        "Benign": 0.5,
+        "Analysis": 0.0625,
+        "Backdoor": 0.0625,
+        "DoS": 0.0625,
+        "Exploits": 0.0625,
+        "Fuzzers": 0.0625,
+        "Generic": 0.0625,
+        "Reconnaissance": 0.0625,
+        "Shellcode": 0.0625,
+        "Worms": 0.0
+    },
+    "feature_groups": {
+        "protocol_metadata": [
+            "PROTOCOL"
+        ],
+        "volume_and_duration": [
+            "IN_BYTES",
+            "IN_PKTS",
+            "OUT_BYTES",
+            "OUT_PKTS"
+        ],
+        "tcp_state_and_retransmissions": [
+            "TCP_WIN_MAX_OUT",
+            "RETRANSMITTED_OUT_BYTES"
+        ],
+        "packet_characteristics": [
+            "MAX_IP_PKT_LEN"
+        ],
+        "directional_rates": [
+            "SRC_TO_DST_SECOND_BYTES",
+            "DST_TO_SRC_SECOND_BYTES",
+            "SRC_TO_DST_AVG_THROUGHPUT",
+            "DST_TO_SRC_AVG_THROUGHPUT"
+        ],
+        "application_metadata": [
+            "FTP_COMMAND_RET_CODE"
+        ]
+    },
+    "feature_weights": {
+        "PROTOCOL": 0.16666666666666666,
+        "IN_BYTES": 0.041666666666666664,
+        "IN_PKTS": 0.041666666666666664,
+        "OUT_BYTES": 0.041666666666666664,
+        "OUT_PKTS": 0.041666666666666664,
+        "TCP_WIN_MAX_OUT": 0.08333333333333333,
+        "RETRANSMITTED_OUT_BYTES": 0.08333333333333333,
+        "MAX_IP_PKT_LEN": 0.16666666666666666,
+        "SRC_TO_DST_SECOND_BYTES": 0.041666666666666664,
+        "DST_TO_SRC_SECOND_BYTES": 0.041666666666666664,
+        "SRC_TO_DST_AVG_THROUGHPUT": 0.041666666666666664,
+        "DST_TO_SRC_AVG_THROUGHPUT": 0.041666666666666664,
+        "FTP_COMMAND_RET_CODE": 0.16666666666666666
+    },
+    "objective_scenarios": {
+        "class_priority": {
+            "size": 0.1,
+            "category_counts": 0.4,
+            "feature_distribution": 0.4,
+            "component_concentration": 0.1
+        },
+        "balanced": {
+            "size": 0.1,
+            "category_counts": 0.3,
+            "feature_distribution": 0.5,
+            "component_concentration": 0.1
+        },
+        "distribution_priority": {
+            "size": 0.1,
+            "category_counts": 0.2,
+            "feature_distribution": 0.6,
+            "component_concentration": 0.1
+        }
+    },
+    "concentration": {
+        "top_k": [
+            20,
+            50,
+            100
+        ],
+        "top_k_weight": 0.5,
+        "max_share_weight": 0.5,
+        "max_share_thresholds": {
+            "Train": 0.15,
+            "Validation": 0.1,
+            "Test": 0.1
+        }
+    },
+    "definitions": {
+        "C1_size": "Mean absolute relative deviation from target split ratios.",
+        "C1_categories": "Mean Jensen-Shannon distance between each split category distribution and global category distribution.",
+        "C2_features": "Weighted mean Jensen-Shannon distance across feature groups, features, categories and split pairs.",
+        "C3_concentration": "0.5 * mean top-K component-mass JS + 0.5 * mean normalized largest-component-share penalty.",
+        "C4_integrity": "Each connected component must have exactly one split owner."
+    },
+    "limitations": [
+        "Synthetic tests validate mathematical behavior, not optimizer performance.",
+        "C4 component ownership validation does not replace row-level feature-pattern overlap audit.",
+        "Worms has zero weight in C2 feature-distribution objective due to its low sample count, but remains in C1 category-count objective."
+    ],
+    "freeze_status": "FROZEN",
+    "freeze_id": "K94",
+    "freeze_timestamp_utc": "2026-11-24T20:27:34.556770+00:00",
+    "freeze_metadata": {
+        "source_specification": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/objective_synthetic_validation_K93/universal_v3_objective_specification_K93.json",
+        "source_specification_sha256": "7ab99e8738984e40112e58157afb3fcf657d225330a39a9ad01d06224990e142",
+        "source_tests_sha256": "cb4edac69569a8ba4258a31ce14da54f1d2ce3fe481a7b6564e191163579e122",
+        "source_summary_sha256": "6820c8f9968e8405837b43691805adff34fbd9f87a452519f659ae3831e13c78",
+        "audit_checks_total": 43,
+        "audit_checks_passed": 43,
+        "audit_checks_failed": 0,
+        "component_mapping_rows": 2390275,
+        "component_mapping_unique_components": 85209,
+        "K88_profile_file_count": 19,
+        "K88_profile_total_bytes": 1332696740,
+        "K92_artifacts": {
+            "C1_size_detail.csv": true,
+            "C1_category_detail.csv": true,
+            "C2_feature_objective_detail.csv": true,
+            "C2_feature_pair_detail.csv": true,
+            "C3_concentration_detail.csv": true,
+            "C4_integrity_check.csv": true,
+            "V1_V2_objective_baseline.csv": true,
+            "feature_pair_JS_partial.csv": true
+        },
+        "V2_split_archive": "/content/drive/MyDrive/ICMCIS_2027/data_splits_universal_direct_v2_seed42.npz",
+        "V2_split_archive_keys": [
+            "train_idx",
+            "val_idx",
+            "test_idx",
+            "component_split_assignment"
+        ]
+    },
+    "implementation_notes": [
+        "C4 is a hard integrity constraint, not an objective term.",
+        "C3 internal weighting is explicitly frozen at 50% top-K and 50% max-share penalty.",
+        "The frozen specification does not authorize splitting connected components.",
+        "The final V3 split must undergo row-level direct feature-pattern overlap auditing.",
+        "Synthetic validation does not establish optimizer quality or global optimality."
+    ]
+}

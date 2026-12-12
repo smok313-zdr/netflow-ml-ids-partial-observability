@@ -1,0 +1,76 @@
+{
+    "step": "K96",
+    "finished_utc": "2026-11-24T20:51:15.884915+00:00",
+    "starting_point": "Universal V1",
+    "optimizer": "Two-pass greedy coordinate descent",
+    "candidate_pool_size": 1600,
+    "passes": 2,
+    "candidate_operations_per_scenario": 3200,
+    "scenarios": [
+        "balanced",
+        "class_priority",
+        "distribution_priority"
+    ],
+    "features": [
+        "PROTOCOL",
+        "IN_BYTES",
+        "IN_PKTS",
+        "OUT_BYTES",
+        "OUT_PKTS",
+        "TCP_WIN_MAX_OUT",
+        "RETRANSMITTED_OUT_BYTES",
+        "MAX_IP_PKT_LEN",
+        "SRC_TO_DST_SECOND_BYTES",
+        "DST_TO_SRC_SECOND_BYTES",
+        "SRC_TO_DST_AVG_THROUGHPUT",
+        "DST_TO_SRC_AVG_THROUGHPUT",
+        "FTP_COMMAND_RET_CODE"
+    ],
+    "categories": [
+        "Benign",
+        "Analysis",
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Fuzzers",
+        "Generic",
+        "Reconnaissance",
+        "Shellcode",
+        "Worms"
+    ],
+    "frozen_configuration": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/objective_freeze_K94/universal_v3_objective_specification_K94_FROZEN.json",
+    "baseline_aggregates": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/optimizer_K96/V1_base_histogram_aggregates.npz",
+    "candidate_pool": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/optimizer_K96/candidate_pool.npy",
+    "candidate_histogram_cache": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/optimizer_K96/candidate_histogram_cache.npy",
+    "comparison_csv": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/optimizer_K96/K96_V1_V3_objective_comparison.csv",
+    "scenario_results": {
+        "balanced": {
+            "split_file": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/optimizer_K96/final_splits/data_splits_universal_v3_balanced_seed42.npz",
+            "objective_scores": {
+                "class_priority": 0.112633908287958,
+                "balanced": 0.1337438631882426,
+                "distribution_priority": 0.1548538180885272
+            },
+            "accepted_moves": 1063
+        },
+        "class_priority": {
+            "split_file": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/optimizer_K96/final_splits/data_splits_universal_v3_class_priority_seed42.npz",
+            "objective_scores": {
+                "class_priority": 0.11345214929792458,
+                "balanced": 0.13479644774124222,
+                "distribution_priority": 0.15614074618455986
+            },
+            "accepted_moves": 1035
+        },
+        "distribution_priority": {
+            "split_file": "/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/optimizer_K96/final_splits/data_splits_universal_v3_distribution_priority_seed42.npz",
+            "objective_scores": {
+                "class_priority": 0.11246853245469642,
+                "balanced": 0.13343733789375234,
+                "distribution_priority": 0.15440614333280825
+            },
+            "accepted_moves": 1096
+        }
+    },
+    "methodological_note": "The optimizer performs bounded greedy coordinate descent over a deterministic candidate subset. It does not establish global optimality. Connected components remain indivisible."
+}

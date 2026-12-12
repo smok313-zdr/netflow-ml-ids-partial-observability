@@ -1,0 +1,44 @@
+check,passed,detail
+Google Drive root exists,True,/content/drive/MyDrive/ICMCIS_2027
+Required K93 file: universal_v3_objective_specification_K93.json,True,/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/objective_synthetic_validation_K93/universal_v3_objective_specification_K93.json
+Required K93 file: K93_synthetic_validation_tests.csv,True,/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/objective_synthetic_validation_K93/K93_synthetic_validation_tests.csv
+Required K93 file: K93_synthetic_validation_summary.json,True,/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/objective_synthetic_validation_K93/K93_synthetic_validation_summary.json
+K93 reports successful validation,True,True
+K93 reports 16 tests passed,True,16
+K93 reports zero failed tests,True,0
+K93 test CSV contains 16 rows,True,Rows=16
+All K93 CSV tests passed,True,Passed=16
+Target ratios sum to one,True,"[0.7, 0.15, 0.15]"
+Target ratios equal 70/15/15,True,"[0.7, 0.15, 0.15]"
+Three split names defined,True,"['Train', 'Validation', 'Test']"
+Ten attack categories defined,True,Count=10
+Category weights sum to one,True,Sum=1.0
+Benign category weight = 0.50,True,0.5
+Eight attack categories weighted equally,True,"{'Analysis': 0.0625, 'Backdoor': 0.0625, 'DoS': 0.0625, 'Exploits': 0.0625, 'Fuzzers': 0.0625, 'Generic': 0.0625, 'Reconnaissance': 0.0625, 'Shellcode': 0.0625}"
+Worms excluded from C2 feature objective,True,0.0
+Six feature groups defined,True,"Groups=['protocol_metadata', 'volume_and_duration', 'tcp_state_and_retransmissions', 'packet_characteristics', 'directional_rates', 'application_metadata']"
+Thirteen features defined,True,Features=13
+No duplicate features across groups,True,Unique=13
+Feature weight keys match group features,True,Weights=13; group features=13
+Feature weights sum to one,True,Sum=1.0
+All six feature groups have equal total weight,True,"{'protocol_metadata': 0.16666666666666666, 'volume_and_duration': 0.16666666666666666, 'tcp_state_and_retransmissions': 0.16666666666666666, 'packet_characteristics': 0.16666666666666666, 'directional_rates': 0.16666666666666666, 'application_metadata': 0.16666666666666666}"
+Equal feature weights within each group,True,"{'protocol_metadata': True, 'volume_and_duration': True, 'tcp_state_and_retransmissions': True, 'packet_characteristics': True, 'directional_rates': True, 'application_metadata': True}"
+Three objective weighting variants defined,True,"['class_priority', 'balanced', 'distribution_priority']"
+All objective variants have valid weights,True,"{'class_priority': True, 'balanced': True, 'distribution_priority': True}"
+"C3 top-K values equal [20, 50, 100]",True,"[20, 50, 100]"
+C3 top-K and max-share weights sum to one,True,Top-K=0.5; max-share=0.5
+C3 internal weights equal 50/50,True,Top-K=0.5; max-share=0.5
+C3 max-share thresholds are correct,True,"{'Train': 0.15, 'Validation': 0.1, 'Test': 0.1}"
+C4 definition is present,True,Each connected component must have exactly one split owner.
+C4 is not an objective weight,True,"C4 remains a hard integrity constraint, not an optimized score."
+K92 baseline directory exists,True,/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/objective_baseline_V1_V2
+All eight K92 baseline artifacts exist,True,"{'C1_size_detail.csv': True, 'C1_category_detail.csv': True, 'C2_feature_objective_detail.csv': True, 'C2_feature_pair_detail.csv': True, 'C3_concentration_detail.csv': True, 'C4_integrity_check.csv': True, 'V1_V2_objective_baseline.csv': True, 'feature_pair_JS_partial.csv': True}"
+K88 feature profile directory exists,True,/content/drive/MyDrive/ICMCIS_2027/results/universal_v3/component_feature_profiles_v1
+K88 profile directory is not empty,True,Files=19; size=1.241 GB
+Universal component assignment file exists,True,/content/drive/MyDrive/ICMCIS_2027/results/data_integrity/universal_feature_groups/universal_component_assignment.npz
+row_component key exists,True,"['row_component', 'component_unique_counts', 'component_record_counts', 'component_label_counts']"
+"Component mapping contains 2,390,275 rows",True,Rows=2390275
+"Component mapping contains 85,209 components",True,Unique components=85209
+Component identifiers are non-negative,True,Minimum ID=0
+Universal V2 split file exists,True,/content/drive/MyDrive/ICMCIS_2027/data_splits_universal_direct_v2_seed42.npz
+Universal V2 split archive contains arrays,True,"['train_idx', 'val_idx', 'test_idx', 'component_split_assignment']"
