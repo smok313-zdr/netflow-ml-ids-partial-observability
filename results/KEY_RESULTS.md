@@ -1,3 +1,5 @@
+> **Terminology:** S0–S8 are controlled feature-availability profiles; S4 removes packet-characteristic fields. Experiments A, B, and C are the three training/inference strategies. Universal V3 is the final cross-scenario train/validation/test split, not a detector version. See the [main README glossary](../README.md#terminology-and-reading-guide) for definitions.
+ 
 # Selected final results (Universal V3)
 
 ## Frozen split
