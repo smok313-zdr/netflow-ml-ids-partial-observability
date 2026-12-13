@@ -11,7 +11,7 @@ For definitions of NetFlow, feature availability, scenarios S0–S8, Experiments
 - **B-Best:** for each profile, the Experiment B imputation selected using validation Macro-F1.
 - **Experiment C — randomized masking during training:** one detector is trained on records assigned to different feature-availability profiles, then evaluated separately under each profile.
 - **S0–S8:** the nine feature-availability profiles. S0 is the complete 37-feature profile; S4 removes packet-characteristic fields and retains 26 features.
-- **Universal V3:** the final cross-scenario train/validation/test partition. V1 and V2 are earlier partitioning iterations, not detector versions.
+- **Universal V3:** the final cross-scenario train/validation/test partition. V1 and V2 are earlier partitioning iterations, not detector versions. The similarly named component_feature_profiles_v1 folder contains a versioned supporting data representation, not a detector.
 - **K-stage labels:** internal experiment-stage identifiers used in filenames. They identify when an artifact was generated; they are not separate algorithms or model versions.
 
 ## Folder and file guide
@@ -21,7 +21,7 @@ For definitions of NetFlow, feature availability, scenarios S0–S8, Experiments
 | universal_v3/objective_freeze_K94/ | The frozen specification of the objective used to construct the final data partition, plus configuration audits. |
 | universal_v3/optimizer_K96/ | Records from the split-optimization run, final partition metrics, and the integrity report. |
 | universal_v3/optimizer_K96/final_splits/ | The exact train/validation/test row indices and metrics for the selected distribution-priority partition. |
-| universal_v3/component_feature_profiles_v1/ | The mapping from each dataset row to its connected component, plus component-level metadata used by the bootstrap analysis. |
+| universal_v3/component_feature_profiles_v1/ | The row-to-component mapping and component-level feature-distribution summaries used during split analysis and bootstrap. The v1 suffix identifies this artifact format, not a model version. |
 | universal_v3/experiment_A_distribution_priority/ | Feature definitions and results for scenario-specific training. |
 | universal_v3/experiment_B_distribution_priority/ | Baseline results for the fixed full-feature detector evaluated with missing features at the fixed 0.5 threshold. |
 | universal_v3/experiment_B_sensitivity_K103/ | Comparison of NaN, zero, and median imputation, including validation-selected thresholds and test predictions. |
