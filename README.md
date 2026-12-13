@@ -2,7 +2,7 @@
 
 This repository accompanies the study **“Robustness of Machine Learning-Based Intrusion Detection Under Partial NetFlow Observability for Military Communication Networks”** (ICMCIS 2027).
 
-The study examines a practical monitoring problem: a network intrusion detector may receive flow records containing different sets of fields because exporters, observation points, or telemetry configurations differ. We test how this reduced feature availability affects **one binary machine-learning intrusion detector**, and compare three ways of training and using it.
+The study examines a practical monitoring problem: a network intrusion detector may receive flow records containing different sets of fields because exporters, observation points, or telemetry configurations differ. We study one binary classification task (benign versus attack) and use the same classifier family throughout. Depending on the strategy, the experiments train separate instances of that classifier or a single model exposed to several feature profiles.
 
 The experiments use the public NF-UNSW-NB15-v2 benchmark. They do **not** use operational military network traffic. The military relevance is therefore in the monitoring and system-design implications, not in field validation.
 
@@ -13,10 +13,10 @@ The terms below are used throughout the paper, notebook, and result files. They 
 | Term | Meaning in this study |
 |---|---|
 | **NetFlow / IPFIX** | Technologies for exporting summaries of network flows. A flow record contains metadata such as protocol, byte and packet counts, duration, or packet-length statistics; it is not the full packet payload. |
-| **Feature** | One field in a flow record that can be supplied to the machine-learning detector. The complete reference input contains 37 features. |
+| **IDS / ML-IDS** | Intrusion detection system / machine-learning-based intrusion detection system. In this study, the term refers to the flow-based detection task and classifier, not to a comparison of different commercial IDS products. |\n| **Feature** | One field in a flow record that can be supplied to the machine-learning detector. The complete reference input contains 37 features. |
 | **Partial observability / feature availability** | A situation in which only some of the flow-record fields are available to the detector. In this experiment, it is represented by removing predefined groups of features. |
 | **Scenario S0–S8** | One of nine controlled feature-availability profiles. **S0** retains all 37 features. **S1** removes protocol identifiers; **S2** removes volume and duration fields; **S3** removes TCP-state, retransmission, and TCP-window fields; **S4** removes packet-characteristic fields; **S5** removes directional-rate fields; **S6** removes all application metadata; **S7** removes DNS metadata; and **S8** removes protocol identifiers together with DNS/FTP metadata. |
-| **S4** | The profile that removes 11 packet-characteristic features, including TTL, packet-length, and packet-size-distribution fields. It retains 26 of the original 37 features. It is a test scenario, not a model or software version. |
+| **S4** | The profile that removes 11 packet-characteristic features, including TTL, packet-length, and packet-size-distribution fields. It retains 26 of the original 37 features. It is a test scenario, not a model or software version. |\n| **NaN** | A standard numerical marker meaning “not a number”; here it represents a feature value that is unavailable, rather than a measured zero. |
 | **Experiment A — scenario-specific training** | A separate detector is trained for each feature-availability scenario, using only the features available in that scenario. |
 | **Experiment B — fixed full-feature model** | One detector is trained using all features in S0 and then kept unchanged at inference. Missing fields are represented using NaN, zero, or the training-set median. |
 | **B-Best** | For each scenario, the Experiment B imputation method that achieves the highest Macro-F1 on the validation data. The test data is not used to select it. |
@@ -25,7 +25,7 @@ The terms below are used throughout the paper, notebook, and result files. They 
 | **Universal V1 / V2 / V3** | Names for successive versions of the cross-scenario data-partitioning procedure, **not versions of the machine-learning detector**. This public repository contains the final Universal V3 split. |
 | **Universal V3 split** | The final train/validation/test partition. Records with identical feature projections under any of the nine scenarios are linked; links are closed transitively into connected components, and each component is kept wholly within one partition. This reduces overlap of identical model inputs across partitions; it is not a session- or five-tuple-based split and does not prove complete statistical independence. |
 | **Distribution-priority split** | The selected Universal V3 partition. Its optimization places the greatest weight on similarity of feature distributions across the three partitions, while also considering partition sizes, attack-category counts, and component concentration. |
-| **Component** | A group of records connected through identical feature projections in at least one tested scenario, including transitive links. Components are kept intact during partitioning and are also used as the resampling unit in the paired bootstrap. |
+| **Component** | A group of records connected through identical feature projections in at least one tested scenario, including transitive links. Components are kept intact during partitioning and are also used as the resampling unit in the paired bootstrap. |\n| **component_feature_profiles_v1** | The name of a supporting artifact folder containing component-level feature-distribution summaries and the row-to-component mapping. The “v1” suffix identifies this artifact representation, not a version of the detector. |
 | **Threshold selection** | Choosing the score threshold that converts the detector's output into benign/attack predictions. Thresholds are selected on validation data, not on the test data. |
 | **Macro-F1** | The unweighted mean of the F1 scores for the benign and attack classes. It evaluates performance at a selected decision threshold. |
 | **Average precision (AP)** | A summary of precision across recall levels. It evaluates score ranking across thresholds rather than performance at one selected threshold. |
@@ -33,7 +33,7 @@ The terms below are used throughout the paper, notebook, and result files. They 
 | **Paired component bootstrap** | An uncertainty analysis that resamples test components and applies the same resampled weights to both models in a comparison. This preserves pairing and keeps related records together. |
 | **K-stage labels (for example, K98 or K108)** | Internal identifiers used when the experiments were developed and saved. They are bookkeeping labels for analysis stages, not model versions or methods. The result index explains the stages in plain language. |
 
-The classifier used in all three experiments is **HistGradientBoostingClassifier** from scikit-learn. The study compares training and inference strategies, not different IDS products or classifier families.
+The classifier family used in all three experiments is **HistGradientBoostingClassifier** from scikit-learn. The study compares training and inference strategies, not different IDS products or classifier families.
 
 ## Repository contents
 
